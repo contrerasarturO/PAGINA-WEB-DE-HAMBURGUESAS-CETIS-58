@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos - Hamburguesas 2EM</title>
+    <link rel="stylesheet" href="style.css">
+    <a href="index.html">Regresar</a>
+    <style>
+        .products-container { display: flex; flex-wrap: wrap; justify-content: space-around; padding: 80px 0; }
+        .product-item { width: 30%; text-align: center; margin-bottom: 50px; }
+        .product-item img { width: 100%; max-width: 250px; transition: 0.3s; }
+        .product-item:hover img { scale: 1.1; }
+        .product-item h3 { font-size: 40px; margin: 15px 0; }
+        .price { font-size: 25px; color: #f55442; margin-bottom: 20px; display: block; }
+        @media (max-width: 768px) { .product-item { width: 100%; } }
+    </style>
+</head>
+<body>
+    <header class="header" style="min-height: 10vh;">
+        <div class="header-content container">
+            <h1>Nuestros Productos</h1>
+        </div>
+    </header>
+
+    <div class="products-container container">
+        <div class="product-item">
+            <img src="img/header.png" alt="">
+            <h3>Hamburguesa Clásica</h3>
+            <span class="price">$120.00 MXN</span>
+            <a href="#" class="btn-2">Agregar</a>
+        </div>
+        <div class="product-item">
+            <img src="img/hamburguesa con queso.png" alt="">
+            <h3>Hamburguesa con queso</h3>
+            <span class="price">$90.00 MXN</span>
+            <a href="#" class="btn-2">Agregar</a>
+        </div>
+        <div class="product-item">
+            <img src="img/hamburguesa doble carne.png" alt="">
+            <h3>Hamburguesa doble carne</h3>
+            <span class="price">$150.00 MXN</span>
+            <a href="#" class="btn-2">Agregar</a>
+        </div>
+    </div>
+</body>
+</html>

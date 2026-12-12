@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios - Hamburguesas 2EM</title>
+    <link rel="stylesheet" href="style.css">
+     <a href="index.html">Regresar</a>
+    <style>
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            padding: 100px 20px;
+        }
+        .service-card {
+            text-align: center;
+            padding: 40px;
+            background: #fff;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+        }
+        .service-card:hover { transform: translateY(-10px); }
+        .service-card img { width: 80px; margin-bottom: 20px; }
+        .service-card h3 { font-size: 35px; color: #323232; margin-bottom: 15px; }
+        .service-title { text-align: center; padding-top: 50px; font-size: 60px; color: #323232; }
+    </style>
+</head>
+<body>
+    <header class="header" style="min-height: 10vh;">
+        <div class="header-content container">
+            <h1>Nuestros Servicios</h1>
+        </div>
+    </header>
+
+    <h2 class="service-title">¿Qué ofrecemos?</h2>
+    <div class="services-grid container">
+        <div class="service-card">
+            <img src="img/hamburguesa.png" alt="">
+            <h3>Eventos Privados</h3>
+            <p>Llevamos el sabor faltante a tus fiestas y reuniones con camiones de hamburguesas.</p>
+        </div>
+        <div class="service-card">
+            <img src="img/logo.svg" alt="">
+            <h3>Distribución</h3>
+            <p>Abastecemos a nuestros restaurantes con los productos más frescos del mercado </p>
+        </div>
+        <div class="service-card">
+            <img src="img/ab2.png" alt="">
+            <h3>Papas Fritas</h3>
+            <p>Las mejores papas fritas en el municipio</p>
+        </div>
+    </div>
+</body>
+</html>
